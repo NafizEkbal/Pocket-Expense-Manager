@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dialogbkg">
+
+    <ImageView
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_horizontal_rule_24"
+        android:layout_gravity="center|top"
+        android:scaleType="centerCrop"
+        app:tint="@color/lavender"
+        android:contentDescription="@string/todo" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:padding="10dp">
+
+
+        <TextView
+            android:id="@+id/add_income"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/income"
+            android:drawablePadding="10dp"
+            android:textColor="@color/lavender"
+            android:layout_marginStart="30dp"
+            android:textSize="25sp"
+            app:drawableStartCompat="@drawable/baseline_add_24"
+            app:drawableTint="@color/lavender"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+
+        <TextView
+            android:id="@+id/add_expense"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense"
+            android:drawablePadding="10dp"
+            android:textColor="@color/lavender"
+            android:layout_marginStart="30dp"
+            android:textSize="25sp"
+            app:drawableStartCompat="@drawable/baseline_remove_24"
+            app:drawableTint="@color/lavender" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="30dp">
+
+
+        <TextView
+            android:id="@+id/cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:textColor="@color/lavender"
+            android:layout_marginStart="30dp"
+            android:textSize="25sp"
+            app:drawableStartCompat="@drawable/baseline_cancel_24"
+            app:drawableTint="@color/lavender"
+            android:drawablePadding="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

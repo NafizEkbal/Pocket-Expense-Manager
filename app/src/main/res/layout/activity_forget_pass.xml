@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/pagebkg"
+    tools:context=".forgetPass">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="30dp"
+        android:elevation="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:backgroundTint="@color/white"
+            android:background="@drawable/custom_edittext"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/forgotPass"
+                android:textColor="@color/lavender"
+                android:textStyle="bold"
+                android:textSize="36sp"
+                android:textAlignment="center"/>
+
+            <EditText
+                android:id="@+id/rst_email"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_edittext"
+                android:inputType="textEmailAddress"
+                android:hint="@string/EmailHint"
+                android:textColorHint="@color/black"
+                android:drawableStart="@drawable/baseline_email_24"
+                android:drawablePadding="8dp"
+                android:textColor="@color/black"
+                android:autofillHints="emailAddress"
+                android:layout_marginTop="40dp"
+                android:padding="15dp"/>
+
+
+            <ProgressBar
+                android:id="@+id/rst_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btn_rst"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/resetPass"
+                android:textSize="18sp"
+                android:backgroundTint="@color/lavender"
+                app:cornerRadius="20dp"
+                android:layout_marginTop="30dp"/>
+            <Button
+                android:id="@+id/btn_bck"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                app:cornerRadius="20dp"
+                android:text="@string/back"
+                android:textSize="18sp"
+                android:backgroundTint="@color/lavender"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</ScrollView>
